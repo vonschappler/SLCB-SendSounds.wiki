@@ -92,4 +92,4 @@ To open the dashboard using Streamlabs Chatbot, you can either:
 
 ## Using the script:
 
-## Creating commands:
+## Creating custom commands:
