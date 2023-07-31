@@ -357,6 +357,46 @@ This tab is used to display some basic and aditional information about the scrip
 <hr>
 
 ## OBS Settings:
+This set of instruction is going to help you on adding and setting **OBS** to use the script.
+
+### Adding the Overlay
+
+Adding the overlay to use with this script works as adding any overlay on it. But in order to provide a better set of instructions to maximize the compatiblity between the script and **OBS**.
+
+**NOTE: Remember that the order how the applications *Streamlabs Chatbot* and *OBS* are opened may affect in the final result. *ALWAYS* open the chatbot before opening OBS!**
+
+1. Right-click on the script name `[SLCB] SendSounds` on the **Scripts** tab on **Streamlabs Chatbot** and select the option `Insert Api Key`
+2. Select the scene where you want to add the overlay
+3. Add a new Browser Source on **OBS** on the selected scene with the name you want
+
+![New scene](images/new-scene.png)
+
+
+4. On the source properties, make sure that:
+    1. The option `Local file` is unchecked
+    1. The option URL has a value that matches the format:
+    
+        ``file:///<script_folder>/SLCB_SendSounds/SLCB_SendSounds_Overlay/sendsounds.html``
+    
+        replacing `<script_folder>` by the directory where your script is installed
+
+    1. Both `Width` and `Height` are set to `1`
+    1. The option `Control audio via OBS` is chekced
+    1. The option `Refresh browser scene when scene becomes active` is checked
+    1. Everything else is set as default
+
+![OBS settings](images/properties.png)
+
+5. Set the volume level of the source created to the maximum value (0db)
+
+![Volume level](images/volume.png)
+
+6. Adjust the tracks settings in a way it would play on both stream and VODs inside OBS, making sure to organize your audio tracks on the settings. An example of those settings is displayed below.
+
+![Settings A](images/obs-settings_a.png)
+
+![Settings B](images/obs-settings_b.png)
+ 
 <hr>
 
 ## Using the Script:
@@ -394,4 +434,5 @@ b. Filled info assuming the selected triger is `#` and the sound trigger is `my-
 4. Proceed with the command creation following the **Streamlabs Chatbot** documentation for creating commands
 
 [^1]: Keep in mind that the script loading is still affected by how many sounds are stored in the sounds folder
+
 [^2]: Note that it's also possible to add any chat message using custom commands. To learn more, pleace refer the section [Creating Custom Commands](#creating-custom-commands) above.
