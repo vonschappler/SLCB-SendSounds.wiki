@@ -35,19 +35,19 @@ The commands can be easily imported using the import function in the tabs comman
 
 1. Open the **Streamlabs Chatbot Commands** tab
 
-![commands tab](images/commands.png)
+![commands tab](./images/commands.png)
 
 2. Click on the button `Import`
 
-![Import button](images/import.png)
+![Import button](./images/import.png)
 
 3. Search for the file `[SLCB] SendSounds_commands.abcomg` inside the script folder, selecting it then clicking on the button `Open`
 
-![abcomg file selection](images/abcomg.png)
+![abcomg file selection](./images/abcomg.png)
 
 4. If a pop-up window similar to the one below is shown up, just click on `Yes`
 
-![pop-up](images/pop-up.png)
+![pop-up](./images/pop-up.png)
 
 5. Test the commands and script by typing  `!soundsdb` on the bot console. IF everything is working as intended, the script dashboard will open.
 
@@ -103,7 +103,7 @@ The commands are listed in alphabetic order:
 
 The main script interface (accesssible by clicking on the **Scripts** tab of **Streamlabs Chatobt**) is formed only by buttons, each one with a specific function:
 
-![Script interface](images/script-interface.png)
+![Script interface](./images/script-interface.png)
 
 **1. README**
 
@@ -243,7 +243,7 @@ The dashboard is formed by sections, as described below:
 This tab is used to control general aspects of the script.
 ##### Script Settings:
 
-![Script Settings](images/script-settings.png)
+![Script Settings](./images/script-settings.png)
 
 1. **Sounds/Commands custom trigger**
     
@@ -276,7 +276,7 @@ This tab is used to control general aspects of the script.
 
 ##### Individual Sounds Adjustments
 
-![sounds-adjustments](images/sound-adjustments.png)
+![sounds-adjustments](./images/sound-adjustments.png)
 
 1. Change settings for sound:
     - Use this option to select one of the sounds added to the sounds database and enable the customization of the sound.
@@ -315,7 +315,7 @@ This tab is used to control general aspects of the script.
 
 #### Database Manager
 
-![Manager](images/manager.png)
+![Manager](./images/manager.png)
 
 1. Fix database integrity - disable mode
     - Use this button to disable all entries from the sound database which were detected by the script as an issue to its integrity
@@ -331,7 +331,7 @@ This tab is used to control general aspects of the script.
 
 #### Logs Controller
 
-![Logs](images/logs.png)
+![Logs](./images/logs.png)
 
 1. Open Dashboard Logs Folder
     - Use this button to open the dashboard logs. A new log is created automatically whenever the dashboard is opened.
@@ -369,7 +369,7 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
 2. Select the scene where you want to add the overlay
 3. Add a new Browser Source on **OBS** on the selected scene with the name you want
 
-![New scene](images/new-scene.png)
+![New scene](./images/new-scene.png)
 
 
 4. On the source properties, make sure that:
@@ -385,17 +385,17 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
     1. The option `Refresh browser scene when scene becomes active` is checked
     1. Everything else is set as default
 
-![OBS settings](images/properties.png)
+![OBS settings](./images/properties.png)
 
 5. Set the volume level of the source created to the maximum value (0db)
 
-![Volume level](images/volume.png)
+![Volume level](./images/volume.png)
 
 6. Adjust the tracks settings in a way it would play on both stream and VODs inside OBS, making sure to organize your audio tracks on the settings. An example of those settings is displayed below.
 
-![Settings A](images/obs-settings_a.png)
+![Settings A](./images/obs-settings_a.png)
 
-![Settings B](images/obs-settings_b.png)
+![Settings B](./images/obs-settings_b.png)
  
 <hr>
 
@@ -415,21 +415,21 @@ To create a custom command compatible with the script, follow the steps below:
 
 1. Open the **Streamlabs Chatbot Commands** tab
 
-![Commands](images/commands.png)
+![Commands](./images/commands.png)
 
 2. Click on the button `Add`
 
-![Add](images/add.png)
+![Add](./images/add.png)
 
 3. Add the command as any other, but remember that inside the field `Command` (displayed in the image below), the value entered **MUST** begin with the selected trigger defined on `Sounds/Commands custom trigger` and then the name of the trigger saved on the database
 
 a. Blank command
 
-![Basic](images/basic.png)
+![Basic](./images/basic.png)
 
 b. Filled info assuming the selected triger is `#` and the sound trigger is `my-sound`
 
-![Basic Filled](images/basic-filled.png)
+![Basic Filled](./images/basic-filled.png)
 
 4. Proceed with the command creation following the **Streamlabs Chatbot** documentation for creating commands
 
