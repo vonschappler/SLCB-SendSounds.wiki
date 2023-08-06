@@ -109,35 +109,35 @@ The main script interface (accesssible by clicking on the **Scripts** tab of **S
 
 Opens the README file (on Github) with some script general information
 
-**1. OPEN USER GUIDE**
+**2. OPEN USER GUIDE**
 
 Opens this documentation
 
-**2. OPEN DASHABOARD**
+**3. OPEN DASHABOARD**
 
 Opens the script dashboard
 
-**3. ONLINE SUPPORT**
+**4. ONLINE SUPPORT**
 
 Opens a link with a **Discord Server** invitation to my personal server where I can provide a better support for you
 
-**4. CHECK FOR UPDATES**
+**5. CHECK FOR UPDATES**
 
 Opens a link with the script releases and updates.
 
-**5. VON SCHAPPLER'S SITE**
+**6. VON SCHAPPLER'S SITE**
 
 Opens my personal website
 
-**6. VON SCHAPPLER'S TWITCH**
+**7. VON SCHAPPLER'S TWITCH**
 
 Opens my Twitch page
 
-**7. DONATE THIS PROJECT**
+**8. DONATE THIS PROJECT**
 
 Opens my PayPal page for donations if you feel inclined to support my work in creating this
 
-**8. Save settings**
+**9. Save settings**
 
 This button has no function in this script
 <hr>
