@@ -117,19 +117,23 @@ Opens the script dashboard
 
 Opens a link with a **Discord Server** invitation to my personal server where I can provide a better support for you
 
-**4. VON SCHAPPLER'S SITE**
+**4. CHECK FOR UPDATES**
+
+Opens a link with the script releases and updates.
+
+**5. VON SCHAPPLER'S SITE**
 
 Opens my personal website
 
-**5. VON SCHAPPLER'S TWITCH**
+**6. VON SCHAPPLER'S TWITCH**
 
 Opens my Twitch page
 
-**6. DONATE THIS PROJECT**
+**7. DONATE THIS PROJECT**
 
 Opens my PayPal page for donations if you feel inclined to support my work in creating this
 
-**7. Save settings**
+**8. Save settings**
 
 This button has no function in this script
 <hr>
@@ -148,13 +152,13 @@ The dashboard can be opened in two different ways:
 To open the dashboard using **Windows Powershell** type the code below when it opens, if you have just one version of Python (Python 2.7.13) installed on your machine:
 
 ```powershell
-cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI; python App.py
+cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI; python SendSounds_App.py
 ```
 
 or the command below if you have two or more Python versions installed:
 
 ```powershell
-cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI; py -2 App.py
+cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SendSounds-GUI; py -2 SendSounds_App.py
 ```
 
 **NOTES:**
@@ -164,13 +168,13 @@ cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI; py -2 Ap
 2. **If you prever using the normal Command Prompt, the commands above need to be used in sightly different way (each command on its line, instead of linked with a ';'):**
 
 ```cmd
-cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI
-python App.py
+cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SendSounds-GUI
+python SendSounds_App.py
 ```
 or
 ```cmd
-cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI
-py -2 App.py
+cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SendSounds-GUI
+py -2 SendSounds_App.py
 ```
 
 - **Tip: In order to make this folder typing on the Command Prompt / Windows PowerShell, make use of the tab key to auto-complete folder names**
@@ -254,7 +258,7 @@ This tab is used to control general aspects of the script.
 
     Use this to enter the folder path where your sounds are stored. The folder can also be selected by clickin on the button `Select a folder...`
 
-    It's important to notice that it's possible to make use of the default folder, `<chatbot_scripts_folder>\SLCB_SendSounds_sounds`, by copying your sounds to this folder.
+    It's important to notice that it's possible to make use of the default folder, `<chatbot_scripts_folder>\SendSounds-Sounds`, by copying your sounds to this folder.
 3. **Global sound volume (overlay)**
 
     Use this to set the global sound volume which can be used as a master volume to all sounds to be played.
@@ -272,7 +276,9 @@ This tab is used to control general aspects of the script.
     Use this button to save any changes made to the fields above. By clicking on this button, the script will:
     - Create the a database with a default trigger based on the name of the audio files added in the sounds folder
     - Check for possible database issues which could affect the script functionalities
-    - In case you change the sounds folder after the datatase was created, disable the previous sounds to prevent the script from taking too long to load[^1]
+    - In case you change the sounds folder after the datatase was created, disable the previous sounds to prevent the script from taking too long to load.<sup>[1](#fn_01)</sup>
+    
+
 
 ##### Individual Sounds Adjustments
 
@@ -287,7 +293,7 @@ This tab is used to control general aspects of the script.
     - Use this option to customize a trigger for the selected sound in case you want to change default trigger created when saving the settings
 
 3. Chat message sent with sound
-    - Use this option to if you want to add an message to be sent with the sound effect when it's played[^2]
+    - Use this option to if you want to add an message to be sent with the sound effect when it's played<sup>[2](#fn_02)</sup>
 
 4. Send chat as
     - Use this option to define how the chat message set on the option `Chat message sent with sound` will be sent on chat
@@ -376,7 +382,7 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
     1. The option `Local file` is unchecked
     1. The option URL has a value that matches the format:
     
-        ``file:///<script_folder>/SLCB_SendSounds/SLCB_SendSounds_Overlay/sendsounds.html``
+        ``file:///<script_folder>/SLCB_SendSounds/SendSounds-Overlay/sendsounds.html``
     
         replacing `<script_folder>` by the directory where your script is installed
 
@@ -433,6 +439,8 @@ b. Filled info assuming the selected triger is `#` and the sound trigger is `my-
 
 4. Proceed with the command creation following the **Streamlabs Chatbot** documentation for creating commands
 
-[^1]: Keep in mind that the script loading is still affected by how many sounds are stored in the sounds folder
+<hr>
 
-[^2]: Note that it's also possible to add any chat message using custom commands. To learn more, pleace refer the section [Creating Custom Commands](#creating-custom-commands) above.
+###### <a name='fn_01'>1</a>: Keep in mind that the script loading is still affected by how many sounds are stored in the sounds folder
+
+###### <a name='fn_02'>2</a>: Note that it's also possible to add any chat message using custom commands. To learn more, pleace refer the section [Creating Custom Commands](#creating-custom-commands) above.
