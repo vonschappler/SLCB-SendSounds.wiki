@@ -152,7 +152,7 @@ The dashboard can be opened in two different ways:
 To open the dashboard using **Windows Powershell** type the code below when it opens, if you have just one version of Python (Python 2.7.13) installed on your machine:
 
 ```powershell
-cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI; python App.py
+cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI; python SendSounds_App.py
 ```
 
 or the command below if you have two or more Python versions installed:
