@@ -107,6 +107,10 @@ The main script interface (accesssible by clicking on the **Scripts** tab of **S
 
 **1. README**
 
+Opens the README file (on Github) with some script general information
+
+**1. OPEN USER GUIDE**
+
 Opens this documentation
 
 **2. OPEN DASHABOARD**
