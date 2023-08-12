@@ -156,7 +156,7 @@ The dashboard can be opened in two different ways:
 To open the dashboard using **Windows Powershell** type the code below when it opens, if you have just one version of Python (Python 2.7.13) installed on your machine:
 
 ```powershell
-cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SLCB_SendSounds_GUI; python SendSounds_App.py
+cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SendSounds-GUI; python SendSounds_App.py
 ```
 
 or the command below if you have two or more Python versions installed:
@@ -307,7 +307,7 @@ This tab is used to control general aspects of the script.
       - **Announcement+Action (/announce /me)**: this will send the message as an announcement while also displaying it as an action
     
 5. Select Sound volume
-    - Use this option to adjust and individual sound effect volume if the default volume level is not audible
+    - Use this option to adjust an individual sound effect volume if the default volume level is not audible
     - It's possible to preview sounds if you want to preview the sound level selected. This will only be enabled IF the optional dependency [pygame 2.0.3](#installing-pygame-203) is installed
 
 6. Enable the use of this sound on stream?
@@ -327,14 +327,17 @@ This tab is used to control general aspects of the script.
 
 ![Manager](./images/manager.png)
 
-1. Fix database integrity - disable mode
-    - Use this button to disable all entries from the sound database which were detected by the script as an issue to its integrity
+1. Disable entries / triggers
+    - Use this option to disable sounds which files are not located inside the selected **Sounds folder** from being triggered
 
-2. Fix database integrity - delete mode
-    - Use this button to delete all entries from the sound database which were detected by the script as an issue to its integrity
+2. Delete entries / triggers
+    - Use this option to delete sounds which files are not located inside the selected **Sounds folder**. This action is irreversible! 
 
-3. Remove triggers without sound from database
-    - Use this button to clear the sounds database by deleting any entries which sound effects files are not found in the default folder
+3. Enable disabled sound triggers
+    - Use this button to re-enable previously disabled sounds by clicking the button **Disable entries / triggers**
+
+4. Delete disabled sounds triggers
+    - Use this option to delete database entries where their trigerring were disabled. This action is irreversible! 
 
 **NOTE: The database manager should be used with extreme care. Changes made in this section are non-reversible!**
 
