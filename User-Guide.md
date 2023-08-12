@@ -56,6 +56,8 @@ The commands are listed in alphabetic order:
 1. **!soundsdb**
     <details>
 
+      **Syntax**: !soundsdb
+
       **Function:** Opens the dashboard to control the base script settings and sounds database
 
       **Usage:** Caster
@@ -66,6 +68,7 @@ The commands are listed in alphabetic order:
     </details>
 1. **!soundslist**
     <details>
+      **Syntax**: !soundslist
 
       **Function:** Lists the last saved sounds from inside the sound database
       
@@ -77,6 +80,7 @@ The commands are listed in alphabetic order:
     </details>
 1. **!soundsrld**
     <details>
+      **Syntax**: !soundsrld
 
       **Function:** Reloads the script and refresh the database with the last saved information provaded in the dashboard for both base script settings and sounds settings
 
@@ -88,6 +92,10 @@ The commands are listed in alphabetic order:
     </details>
 1. **!soundstest**
     <details>
+
+      **Syntax**: !soundstest $trigger
+        
+    where $trigger should be replaced by the sound trigger set on the Dashboard.
 
       **Function:** Allows testing a specific sound with the new settings after a sound is updated in the dashboard and the script is reloaded
 
