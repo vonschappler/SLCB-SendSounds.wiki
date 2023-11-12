@@ -20,5 +20,5 @@
     1. [Adding the Overlay](User-Guide/#adding-the-overlay)
 1. [Using the script](User-Guide/#using-the-script)
 1. [Creating custom commands](User-Guide/#creating-commands)
-1. [Troubleshoot](User-Guide/#troubeshoot)
+1. [Troubleshoot](User-Guide/#troubleshoot)
     1. [Dashboard does not open](User-Guide/#dashboard-does-not-open)
