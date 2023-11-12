@@ -56,7 +56,7 @@ The commands are listed in alphabetic order:
 1. **!soundsdb**
     <details>
 
-      **Syntax**: !soundsdb
+      **Syntax:** !soundsdb
 
       **Function:** Opens the dashboard to control the base script settings and sounds database
 
@@ -68,7 +68,8 @@ The commands are listed in alphabetic order:
     </details>
 1. **!soundslist**
     <details>
-      **Syntax**: !soundslist
+      
+      **Syntax:** !soundslist
 
       **Function:** Lists the last saved sounds from inside the sound database
       
@@ -80,7 +81,8 @@ The commands are listed in alphabetic order:
     </details>
 1. **!soundsrld**
     <details>
-      **Syntax**: !soundsrld
+      
+      **Syntax:** !soundsrld
 
       **Function:** Reloads the script and refresh the database with the last saved information provaded in the dashboard for both base script settings and sounds settings
 
@@ -453,6 +455,26 @@ b. Filled info assuming the selected triger is `#` and the sound trigger is `my-
 ![Basic Filled](./images/basic-filled.png)
 
 4. Proceed with the command creation following the **Streamlabs Chatbot** documentation for creating commands
+
+<hr>
+
+## Troubleshoot:
+
+This is a quick information on how to trobleshoot some of the issues found during the execution of the script. If your issue is not listed here or the solution provided does not work for you, [contact the developer](https://rebrand.ly/vonDiscord) so we can try to find a solution for your specific case.
+
+### Dashboard does not open:
+
+The most common cause for the integrated dashboard not to open is mainly because there is more then a single Python install on the user machine or Python 2.7.13 did not created the necessary enviromental variables in order to work properly.
+
+If you think that's the case, be sure to adjust the user and system variables as displayed below, by placing the correct instalation path as displayed on the images (the images assume that **Python 2.7.13** is installed on the root directory of **D:\\** drive and that the aditional version of Python in the current machine is **Python 3.12**).
+
+1. **User Environment Variables Settings**:
+![User Environment Variable](./images/user-env.png)
+1. **System Environment Variables Settings** :
+![System Environment Variable](./images/system-env.png)
+
+- If you use a different operational system other than Windows, you may need to check the documentation of your operational system in order to set the environmental variables as displayed above.
+- If you use Windows, have followed the ins
 
 <hr>
 
