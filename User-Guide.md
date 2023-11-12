@@ -469,8 +469,10 @@ The most common cause for the integrated dashboard not to open is mainly because
 If you think that's the case, be sure to adjust the user and system variables as displayed below, by placing the correct instalation path as displayed on the images (the images assume that **Python 2.7.13** is installed on the root directory of **D:\\** drive and that the aditional version of Python in the current machine is **Python 3.12**).
 
 1. **User Environment Variables Settings**:
+
 ![User Environment Variable](./images/user-env.png)
 1. **System Environment Variables Settings** :
+
 ![System Environment Variable](./images/system-env.png)
 
 - If you use a different operational system other than Windows, you may need to check the documentation of your operational system in order to set the environmental variables as displayed above.
