@@ -1,10 +1,8 @@
 # Table of contents:
 
 1. [Introduction](./User-Guide/#introduction)
-
    1. [Motivation](./User-Guide/#motivation)
    1. [Features](./User-Guide/#features)
-
 1. [About the Script Commands](./User-Guide/#about-the-script-commands)
     1. [Importing the Commands](./User-Guide/#importing-commands)
     1. [Commands details](./User-Guide/#command-details)
