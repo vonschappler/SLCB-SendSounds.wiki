@@ -1,33 +1,11 @@
 # [SLCB] SendSounds User's Guide
 
-## Introduction:
 
-This script was made with the intention of helping those who wish to separate sound effects audio sent by Streamlabs output to a different channel inside **OBS Studio**. 
-### Motivation:
-
-It's well known that Streamlabs Chatbot allows streamers to enable song requests as well as play sound effects using commands on stream. Both audio outputs, though, are sent to the same channel, which can cause one of the possible "complications"
-
-1. Audio overlap between the song request and the sound effects
-2. No audio effects being played if the streamer opt-in for not saving a specific track on their VODs to prevent clips and other features from **Twitch** to be played with Copyrighted songs
-
-With this in mind, this script was created per request for the streamer [Gwennsday](https://twitch.tv/gwennsday), so they could still have their sound effects played on clips and VODs while keeping them clear of Copyrighted songs.
-
-#### What the script will do:
-  - Simulate a **faux-audio channel** to be added to your track list on **OBS** to separate sound effects added to it from all other audio sent on stream by **Streamlabs Chatbot**
-  - Send any sound effect added to it's database, when trigger by a command, to an invisible overlay, which functions as the **faux-audio channel**
-#### What the script won't do:
-  - Prevent the overlapping audio mentioned
-### Features:
-  - Bot commands to manage script and database of audio files
-  - Better user interface (GUI) made with Python Tkinter to allow easy configuration of the script
-  - Auto creation of sound effects commands with just a few clicks
-  - Customization of individual sound effects
-  - Connection to custom commands created inside the **Commands** tab of **Streamlabs Chatbot**
 <hr>
 
 ## About the Script Commands:
 
-This script was written  with a set of commands that allow easy control of some features of it. The commands are inside the script folder in the file `[SLCB] SendSounds_commands.abcomg`, which is the file that needs to be imported to the **Commands** tab inside **Streamlabs Chabot**.
+This script was written with a set of commands that allow easy control of some features of it. The commands are inside the script folder in the file `[SLCB] SendSounds_commands.abcomg`, which is the file that needs to be imported to the **Commands** tab inside **Streamlabs Chabot**.
 
 ### Importing Commands:
 
@@ -49,65 +27,71 @@ The commands can be easily imported using the import function in the tabs comman
 
 ![pop-up](./images/pop-up.png)
 
-5. Test the commands and script by typing  `!soundsdb` on the bot console. IF everything is working as intended, the script dashboard will open.
+5. Test the commands and script by typing `!soundsdb` on the bot console. IF everything is working as intended, the script dashboard will open.
 
 ### Commands details:
+
 The commands are listed in alphabetic order:
-1. **!soundsdb**
+
+1.  **!soundsdb**
     <details>
 
-      **Syntax:** !soundsdb
+    **Syntax:** !soundsdb
 
-      **Function:** Opens the dashboard to control the base script settings and sounds database
+    **Function:** Opens the dashboard to control the base script settings and sounds database
 
-      **Usage:** Caster
-      
-      **Cooldown:** None
-      
-      **User colldown:** None
+    **Usage:** Caster
+
+    **Cooldown:** None
+
+    **User colldown:** None
     </details>
-1. **!soundslist**
+
+1.  **!soundslist**
     <details>
       
       **Syntax:** !soundslist
 
-      **Function:** Lists the last saved sounds from inside the sound database
-      
-      **Usage:** Caster
-      
-      **Cooldown:** 1 minute
+    **Function:** Lists the last saved sounds from inside the sound database
 
-      **User colldown:** 5 minutes
+    **Usage:** Caster
+
+    **Cooldown:** 1 minute
+
+    **User colldown:** 5 minutes
     </details>
-1. **!soundsrld**
+
+1.  **!soundsrld**
     <details>
       
       **Syntax:** !soundsrld
 
-      **Function:** Reloads the script and refresh the database with the last saved information provaded in the dashboard for both base script settings and sounds settings
+    **Function:** Reloads the script and refresh the database with the last saved information provaded in the dashboard for both base script settings and sounds settings
 
-      **Usage:** Caster
-      
-      **Cooldown:** None
-      
-      **User colldown:** None
+    **Usage:** Caster
+
+    **Cooldown:** None
+
+    **User colldown:** None
     </details>
-1. **!soundstest**
+
+1.  **!soundstest**
     <details>
 
-      **Syntax**: !soundstest $trigger
-        
-    where $trigger should be replaced by the sound trigger set on the Dashboard.
+          **Syntax**: !soundstest $trigger
 
-      **Function:** Allows testing a specific sound with the new settings after a sound is updated in the dashboard and the script is reloaded
+        where $trigger should be replaced by the sound trigger set on the Dashboard.
 
-      **Usage:** Caster
-      
-      **Cooldown:** None
-      
-      **User colldown:** None
-    </details>
-<hr>
+          **Function:** Allows testing a specific sound with the new settings after a sound is updated in the dashboard and the script is reloaded
+
+          **Usage:** Caster
+
+          **Cooldown:** None
+
+          **User colldown:** None
+        </details>
+
+    <hr>
 
 ## About the Script Interface:
 
@@ -150,6 +134,7 @@ Opens my PayPal page for donations if you feel inclined to support my work in cr
 **9. Save settings**
 
 This button has no function in this script
+
 <hr>
 
 ## About the dashboard:
@@ -185,14 +170,15 @@ cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SendSounds-GUI; py -2 SendSou
 cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SendSounds-GUI
 python SendSounds_App.py
 ```
+
 or
+
 ```cmd
 cd <slcb_install>/Services/Scripts/SLCB_SendSounds/SendSounds-GUI
 py -2 SendSounds_App.py
 ```
 
 - **Tip: In order to make this folder typing on the Command Prompt / Windows PowerShell, make use of the tab key to auto-complete folder names**
-
 
 3. **Remember to ALWAYS open either Windows PowerShell or the normal Command Prompt as administrator in order to use the dashboard as an stand-alone application**
 
@@ -205,51 +191,59 @@ Opening the dashboard using Streamlabs Chatbot is a lot eaiser than using the co
 
 To open the dashboard using Streamlabs Chatbot, you can either:
 
-1. **Click on the button ``Open Dashboard`` in the Script GUI inside the ``Scripts`` tab of the chatbot**; or
-2. **IF you have already imported and enabled the commands provided with the script to your ``Commands`` tab, just type the command ``!soundsdb`` on the bot's console tab**.
+1. **Click on the button `Open Dashboard` in the Script GUI inside the `Scripts` tab of the chatbot**; or
+2. **IF you have already imported and enabled the commands provided with the script to your `Commands` tab, just type the command `!soundsdb` on the bot's console tab**.
 
 </details>
-
 
 ### Installing pygame 2.0.3:
 
 This step is totally optional, but if you'd like to make use of all the features provided with the dashboard, follow the steps listed below:
 
+1. Open the link below, download and install Visual Studio C++ for Python:
+   > [Download](https://web.archive.org/web/20190720195601/http://www.microsoft.com/en-us/download/confirmation.aspx?id=44266)
 1. Start **Windows PowerShell** or the **Command Prompt** as administrator
-2. Type one of the commands below:
-    1. If you just have one version of Python installed on your computer:
-    ```powershell
-    pip install pygame
-    ```
-    1. If you have more than one version of Python installed on your computer:
-    ```powershell
-    pip2 install pygame
-    ```
-3. Certify that pygame was installed correctly:
-    1. If you just have one version of Python installed on your computer:
-    ```powershell
-    pip show pygame
-    ```
-    1. If you have more than one version of Python installed on your computer:
-    ```powershell
-    pip2 show pygame
-    ```
 
-    If pygame is successfily installed, the text below should appear on **Windows PowerShell** or in the **Command Prompt**:
-	  ```powershell
-    Name: pygame
-    Version: 2.0.3
-    Summary: Python Game Development
-    Home-page: https://www.pygame.org
-    Author: A community project.
-    Author-email: pygame@pygame.org
-    License: LGPL
-    Location: <python_install>\lib\site-packages
-    Requires:
-    Required-by:
-    ```
+1. Type one of the commands below:
+   1. If you just have one version of Python installed on your computer:
+   ```powershell
+   pip install pygame
+   ```
+   1. If you have more than one version of Python installed on your computer:
+   ```powershell
+   pip2 install pygame
+   ```
+1. Certify that pygame was installed correctly:
+
+   1. If you just have one version of Python installed on your computer:
+
+   ```powershell
+   pip show pygame
+   ```
+
+   1. If you have more than one version of Python installed on your computer:
+
+   ```powershell
+   pip2 show pygame
+   ```
+
+   If pygame is successfily installed, the text below should appear on **Windows PowerShell** or in the **Command Prompt**:
+
+   ```powershell
+   Name: pygame
+   Version: 2.0.3
+   Summary: Python Game Development
+   Home-page: https://www.pygame.org
+   Author: A community project.
+   Author-email: pygame@pygame.org
+   License: LGPL
+   Location: <python_install>\lib\site-packages
+   Requires:
+   Required-by:
+   ```
 
 ### Dashboard Details:
+
 Whenever the **dashboard** is opened, no matter the way you chose to do so, a black window with some log actions will be displayed on screen. By any means close that window or the **dasbhboard** will be closed with it.
 
 When you open the dashboard for the first time, some default/basic settings are created for use with the script.
@@ -259,117 +253,133 @@ The dashboard is formed by sections, as described below:
 #### General:
 
 This tab is used to control general aspects of the script.
+
 ##### Script Settings:
 
 ![Script Settings](./images/script-settings.png)
 
 1. **Sounds/Commands custom trigger**
-    
-    Use this to define which trigger viewers will  use to play any sound effect. Anything typed inside this box will be used.
 
-    **Tip: Avoid using the default command triggers (usually `!` - for the bot -  or `/` - for Twitch) in this field, to prevent the script from being overloaded by commands possible triggers what would conflict with the sounds**
+   Use this to define which trigger viewers will use to play any sound effect. Anything typed inside this box will be used.
+
+   **Tip: Avoid using the default command triggers (usually `!` - for the bot - or `/` - for Twitch) in this field, to prevent the script from being overloaded by commands possible triggers what would conflict with the sounds**
+
 2. **Sounds folder**
 
-    Use this to enter the folder path where your sounds are stored. The folder can also be selected by clickin on the button `Select a folder...`
+   Use this to enter the folder path where your sounds are stored. The folder can also be selected by clickin on the button `Select a folder...`
 
-    It's important to notice that it's possible to make use of the default folder, `<chatbot_scripts_folder>\SendSounds-Sounds`, by copying your sounds to this folder.
+   It's important to notice that it's possible to make use of the default folder, `<chatbot_scripts_folder>\SendSounds-Sounds`, by copying your sounds to this folder.
+
 3. **Global sound volume (overlay)**
 
-    Use this to set the global sound volume which can be used as a master volume to all sounds to be played.
+   Use this to set the global sound volume which can be used as a master volume to all sounds to be played.
+
 4. **Save logs from Streamlabs Chatbot when running the script?**
 
-    Use this option to select if you wish to save **Streamlabs Chatbot** script logs.
+   Use this option to select if you wish to save **Streamlabs Chatbot** script logs.
+
 5. **Restore backup**
 
-    Use this button to revert any changes made to the settings added. This button will work **ONLY** if a backup of a saved script settings is found inside the script folder structure.
+   Use this button to revert any changes made to the settings added. This button will work **ONLY** if a backup of a saved script settings is found inside the script folder structure.
+
 6. **Create backup**
 
-    Use this button to create a backup of the last saved script settings. This button will work **ONLY** if a saved script settings is found inside the script folder structure.
+   Use this button to create a backup of the last saved script settings. This button will work **ONLY** if a saved script settings is found inside the script folder structure.
+
 7. **Save settings**
 
-    Use this button to save any changes made to the fields above. By clicking on this button, the script will:
-    - Create the a database with a default trigger based on the name of the audio files added in the sounds folder
-    - Check for possible database issues which could affect the script functionalities
-    - In case you change the sounds folder after the datatase was created, disable the previous sounds to prevent the script from taking too long to load.<sup>[1](#fn_01)</sup>
-    
+   Use this button to save any changes made to the fields above. By clicking on this button, the script will:
 
+   - Create the a database with a default trigger based on the name of the audio files added in the sounds folder
+   - Check for possible database issues which could affect the script functionalities
+   - In case you change the sounds folder after the datatase was created, disable the previous sounds to prevent the script from taking too long to load.<sup>[1](#fn_01)</sup>
 
 ##### Individual Sounds Adjustments
 
 ![sounds-adjustments](./images/sound-adjustments.png)
 
 1. Change settings for sound:
-    - Use this option to select one of the sounds added to the sounds database and enable the customization of the sound.
-    - If a specific sound is not displayed on the list, clicking on the button `Refresh list` will force an updated of the listed sounds
-    - IF this still do not work, close both the dashboard and **Streamlabs Chatbot** and restar both applications and the list should be updated.
+
+   - Use this option to select one of the sounds added to the sounds database and enable the customization of the sound.
+   - If a specific sound is not displayed on the list, clicking on the button `Refresh list` will force an updated of the listed sounds
+   - IF this still do not work, close both the dashboard and **Streamlabs Chatbot** and restar both applications and the list should be updated.
 
 2. Sound trigger
-    - Use this option to customize a trigger for the selected sound in case you want to change default trigger created when saving the settings
+
+   - Use this option to customize a trigger for the selected sound in case you want to change default trigger created when saving the settings
 
 3. Chat message sent with sound
-    - Use this option to if you want to add an message to be sent with the sound effect when it's played<sup>[2](#fn_02)</sup>
+
+   - Use this option to if you want to add an message to be sent with the sound effect when it's played<sup>[2](#fn_02)</sup>
 
 4. Send chat as
-    - Use this option to define how the chat message set on the option `Chat message sent with sound` will be sent on chat
-      - **Chat**: this will send the message as a normal chat
-      - **Announcement (/announce)**: this will send the message as an announcement, making it more visible in chat
-      - **Action (/me)**: this will send the message as an action
-      - **Announcement+Action (/announce /me)**: this will send the message as an announcement while also displaying it as an action
-    
+   - Use this option to define how the chat message set on the option `Chat message sent with sound` will be sent on chat
+     - **Chat**: this will send the message as a normal chat
+     - **Announcement (/announce)**: this will send the message as an announcement, making it more visible in chat
+     - **Action (/me)**: this will send the message as an action
+     - **Announcement+Action (/announce /me)**: this will send the message as an announcement while also displaying it as an action
 5. Select Sound volume
-    - Use this option to adjust an individual sound effect volume if the default volume level is not audible
-    - It's possible to preview sounds if you want to preview the sound level selected. This will only be enabled IF the optional dependency [pygame 2.0.3](#installing-pygame-203) is installed
+
+   - Use this option to adjust an individual sound effect volume if the default volume level is not audible
+   - It's possible to preview sounds if you want to preview the sound level selected. This will only be enabled IF the optional dependency [pygame 2.0.3](#installing-pygame-203) is installed
 
 6. Enable the use of this sound on stream?
-    - Use this option to enable or disable the use of the selected sound on the script
-    
+   - Use this option to enable or disable the use of the selected sound on the script
 7. Statistics for selected sound
-    - This is a simple display of how many times a specific sound was used since it's addition to dashboard
+
+   - This is a simple display of how many times a specific sound was used since it's addition to dashboard
 
 8. Save changes
-    - Use this button to save all the changes made on the fields above
+
+   - Use this button to save all the changes made on the fields above
 
 9. Ignore changes
-    - Use this button to revert all the changes made on the fields above
-      - This button will not revert changes if changes are already saved by clicking on `Save changes`
+   - Use this button to revert all the changes made on the fields above
+     - This button will not revert changes if changes are already saved by clicking on `Save changes`
 
 #### Database Manager
 
 ![Manager](./images/manager.png)
 
 1. Disable entries / triggers
-    - Use this option to disable sounds which files are not located inside the selected **Sounds folder** from being triggered
+
+   - Use this option to disable sounds which files are not located inside the selected **Sounds folder** from being triggered
 
 2. Delete entries / triggers
-    - Use this option to delete sounds which files are not located inside the selected **Sounds folder**. This action is irreversible! 
+
+   - Use this option to delete sounds which files are not located inside the selected **Sounds folder**. This action is irreversible!
 
 3. Enable disabled sound triggers
-    - Use this button to re-enable previously disabled sounds by clicking the button **Disable entries / triggers**
+
+   - Use this button to re-enable previously disabled sounds by clicking the button **Disable entries / triggers**
 
 4. Delete disabled sounds triggers
-    - Use this option to delete database entries where their trigerring were disabled. This action is irreversible! 
+   - Use this option to delete database entries where their trigerring were disabled. This action is irreversible!
 
 **NOTE: The database manager should be used with extreme care. Changes made in this section are non-reversible!**
-
 
 #### Logs Controller
 
 ![Logs](./images/logs.png)
 
 1. Open Dashboard Logs Folder
-    - Use this button to open the dashboard logs. A new log is created automatically whenever the dashboard is opened.
+
+   - Use this button to open the dashboard logs. A new log is created automatically whenever the dashboard is opened.
 
 2. Delete Dashboard Logs
-    - Use this button to delete all logs created by the dashboard execution
+
+   - Use this button to delete all logs created by the dashboard execution
 
 3. Open Dashboard Logs Folder
-    - Use this button to open the script logs. A new log is created automatically whenever the **Streamlabs Chatbot** is opened, if the option `Save logs from Streamlabs Chatbot when running the script?` is enabled.
 
-5. Delete Dashboard Logs
-    - Use this button to delete all logs created by the **Streamlabs Chatbot** execution
+   - Use this button to open the script logs. A new log is created automatically whenever the **Streamlabs Chatbot** is opened, if the option `Save logs from Streamlabs Chatbot when running the script?` is enabled.
+
+4. Delete Dashboard Logs
+
+   - Use this button to delete all logs created by the **Streamlabs Chatbot** execution
 
 5. Delete All log files
-    - Use this button to delete all logs created by the both dashboard and script execution
+   - Use this button to delete all logs created by the both dashboard and script execution
 
 **NOTE: Remember that logs are important for the developer to track down any issues in case you need support. Deleting them may optmise disk space, but also make tracking issues hard.**
 
@@ -380,13 +390,14 @@ This tab is used to display some basic and aditional information about the scrip
 <hr>
 
 ## OBS Settings:
+
 This set of instruction is going to help you on adding and setting **OBS** to use the script.
 
 ### Adding the Overlay
 
 Adding the overlay to use with this script works as adding any overlay on it. But in order to provide a better set of instructions to maximize the compatiblity between the script and **OBS**.
 
-**NOTE: Remember that the order how the applications *Streamlabs Chatbot* and *OBS* are opened may affect in the final result. *ALWAYS* open the chatbot before opening OBS!**
+**NOTE: Remember that the order how the applications _Streamlabs Chatbot_ and _OBS_ are opened may affect in the final result. _ALWAYS_ open the chatbot before opening OBS!**
 
 1. Right-click on the script name `[SLCB] SendSounds` on the **Scripts** tab on **Streamlabs Chatbot** and select the option `Insert Api Key`
 2. Select the scene where you want to add the overlay
@@ -394,19 +405,19 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
 
 ![New scene](./images/new-scene.png)
 
-
 4. On the source properties, make sure that:
-    1. The option `Local file` is unchecked
-    1. The option URL has a value that matches the format:
-    
-        ``file:///<script_folder>/SLCB_SendSounds/SendSounds-Overlay/sendsounds.html``
-    
-        replacing `<script_folder>` by the directory where your script is installed
 
-    1. Both `Width` and `Height` are set to `1`
-    1. The option `Control audio via OBS` is chekced
-    1. The option `Refresh browser scene when scene becomes active` is checked
-    1. Everything else is set as default
+   1. The option `Local file` is unchecked
+   1. The option URL has a value that matches the format:
+
+      `file:///<script_folder>/SLCB_SendSounds/SendSounds-Overlay/sendsounds.html`
+
+      replacing `<script_folder>` by the directory where your script is installed
+
+   1. Both `Width` and `Height` are set to `1`
+   1. The option `Control audio via OBS` is chekced
+   1. The option `Refresh browser scene when scene becomes active` is checked
+   1. Everything else is set as default
 
 ![OBS settings](./images/properties.png)
 
@@ -419,7 +430,7 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
 ![Settings A](./images/obs-settings_a.png)
 
 ![Settings B](./images/obs-settings_b.png)
- 
+
 <hr>
 
 ## Using the Script:
@@ -427,6 +438,7 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
 To use the script after everything is customized as you want, all that needs to be done is to make use of the trigger to play an added sound in the dashboard.
 
 As an example, if your command trigger was set to `#` and you have an sound effect with the trigger `my-sound`, the sound commands are triggered by any viewer using `#my-sound`.
+
 <hr>
 
 ## Creating Custom Commands:
@@ -434,7 +446,6 @@ As an example, if your command trigger was set to `#` and you have an sound effe
 The way this script was written, makes it possible for you to create custom scripts possible of doing anything allowed by **Streamlabs Chatbot**.
 
 To create a custom command compatible with the script, follow the steps below:
-
 
 1. Open the **Streamlabs Chatbot Commands** tab
 
@@ -471,6 +482,7 @@ If you think that's the case, be sure to adjust the user and system variables as
 1. **User Environment Variables Settings**:
 
 ![User Environment Variable](./images/user-env.png)
+
 1. **System Environment Variables Settings** :
 
 ![System Environment Variable](./images/system-env.png)
