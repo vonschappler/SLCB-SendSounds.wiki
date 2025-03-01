@@ -12,7 +12,7 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
 2. Select the scene where you want to add the overlay
 3. Add a new Browser Source on **OBS** on the selected scene with the name you want
 
-![New scene](./images/new-scene.png)
+![New scene](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/new-scene.png)
 
 4. On the source properties, make sure that:
    1. The option `Local file` is unchecked
@@ -24,14 +24,14 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
    1. The option `Refresh browser scene when scene becomes active` is checked
    1. Everything else is set as default
 
-![OBS settings](./images/properties.png)
+![OBS settings](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/properties.png)
 
 5. Set the volume level of the source created to the maximum value (0db)
 
-![Volume level](./images/volume.png)
+![Volume level](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/volume.png)
 
 6. Adjust the tracks settings in a way it would play on both stream and VODs inside OBS, making sure to organize your audio tracks on the settings. An example of those settings is displayed below.
 
-![Settings A](./images/obs-settings_a.png)
+![Settings A](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/obs-settings_a.png)
 
-![Settings B](./images/obs-settings_b.png)
+![Settings B](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/obs-settings_b.png)

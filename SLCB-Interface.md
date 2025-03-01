@@ -1,6 +1,6 @@
 The main script interface (accesssible by clicking on the **Scripts** tab of **Streamlabs Chatbot**) is formed only by buttons, each one with a specific function:
 
-![Script interface](./images/script-interface.png)
+![Script interface](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/script-interface.png)
 
 ## Buttons in details
 

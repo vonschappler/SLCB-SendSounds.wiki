@@ -60,7 +60,7 @@ This tab is used to control general aspects of the script.
 
 #### Script Settings:
 
-![Script Settings](./images/script-settings.png)
+![Script Settings](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/script-settings.png)
 
 1. **Sounds/Commands custom trigger**
    - Use this to define which trigger viewers will use to play any sound effect. Anything typed inside this box will be used.
@@ -88,7 +88,7 @@ This tab is used to control general aspects of the script.
 
 #### Individual Sounds Adjustments
 
-![sounds-adjustments](./images/sound-adjustments.png)
+![sounds-adjustments](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/sound-adjustments.png)
 
 1. **Change settings for sound:**
    - Use this option to select one of the sounds added to the sounds database and enable the customization of the sound.
@@ -119,7 +119,7 @@ This tab is used to control general aspects of the script.
 
 #### Database Manager
 
-![Manager](./images/manager.png)
+![Manager](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/manager.png)
 
 1. **Disable entries / triggers**
    - Use this option to disable sounds which files are not located inside the selected **Sounds folder** from being triggered
@@ -136,7 +136,7 @@ This tab is used to control general aspects of the script.
 
 #### Logs Controller
 
-![Logs](./images/logs.png)
+![Logs](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/logs.png)
 
 1. **Open Dashboard Logs Folder**
    - Use this button to open the dashboard logs. A new log is created automatically whenever the dashboard is opened.

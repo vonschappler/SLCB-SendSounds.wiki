@@ -6,19 +6,19 @@ The commands can be easily imported using the import function in the tabs comman
 
 1. Open the **Streamlabs Chatbot Commands** tab
 
-![commands tab](./images/commands.png)
+![commands tab](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/commands.png)
 
 2. Click on the button `Import`
 
-![Import button](./images/import.png)
+![Import button](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/import.png)
 
 3. Search for the file `[SLCB] SendSounds_commands.abcomg` inside the script folder, selecting it then clicking on the button `Open`
 
-![abcomg file selection](./images/abcomg.png)
+![abcomg file selection](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/abcomg.png)
 
 4. If a pop-up window similar to the one below is shown up, just click on `Yes`
 
-![pop-up](./images/pop-up.png)
+![pop-up](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/pop-up.png)
 
 5. Test the commands and script by typing `!soundsdb` on the bot console. IF everything is working as intended, the script dashboard will open.
 

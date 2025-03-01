@@ -16,21 +16,21 @@ To create a custom command compatible with the script, follow the steps below:
 
 1. Open the **Streamlabs Chatbot Commands** tab
 
-![Commands](./images/commands.png)
+![Commands](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/commands.png)
 
 2. Click on the button `Add`
 
-![Add](./images/add.png)
+![Add](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/add.png)
 
 3. Add the command as any other, but remember that inside the field `Command` (displayed in the image below), the value entered **MUST** begin with the selected trigger defined on `Sounds/Commands custom trigger` and then the name of the trigger saved on the database
 
 a. Blank command
 
-![Basic](./images/basic.png)
+![Basic](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/basic.png)
 
 b. Filled info assuming the selected triger is `#` and the sound trigger is `my-sound`
 
-![Basic Filled](./images/basic-filled.png)
+![Basic Filled](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/basic-filled.png)
 
 4. Proceed with the command creation following the **Streamlabs Chatbot** documentation for creating commands
 
@@ -48,11 +48,11 @@ If you think that's the case, be sure to adjust the user and system variables as
 
 1. **User Environment Variables Settings**:
 
-![User Environment Variable](./images/user-env.png)
+![User Environment Variable](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/user-env.png)
 
 1. **System Environment Variables Settings** :
 
-![System Environment Variable](./images/system-env.png)
+![System Environment Variable](https://raw.githubusercontent.com/wiki/vonschappler/SLCB-SendSounds/images/system-env.png)
 
 - If you use a different operational system other than Windows, you may need to check the documentation of your operational system in order to set the environmental variables as displayed above.
 - If you use Windows, have followed the ins
