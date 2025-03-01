@@ -67,7 +67,7 @@
 <details>
 <summary>
   <a href='./Using-the-Script'>Using the script</a>
-<summary>
+</summary>
 
 1. [Creating custom commands](./Using-the-Script/#creating-custom-commands)
 
