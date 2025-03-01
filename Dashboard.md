@@ -8,6 +8,7 @@ The dashboard can be opened in two different ways:
 <summary>Using command lines</summary>
 
 > [!note]
+>
 > For simplification purposes, from this point we'll assume that **Streamlabs Chatbot** is installed inside the the folder **C:\SLCB**. If you have a different default downloads folder or saved the files in a different folder, replace `C:\SLCB` by the folder containing the correct path where the chatbot application was installed.
 
 To open the dashboard using your favorte shell (terminal) and type the commands below when it opens, if you have just one version of Python (Python 2.7.13) installed on your machine - remember to press enter after typing each command:
@@ -24,6 +25,7 @@ $ py -2 SendSounds_App.py
 ```
 
 > [!tip]
+>
 > If you are using Powershell as the terminal, both commands can be entered in a single line, just like the example below:
 >
 > ```powershell
@@ -33,6 +35,7 @@ $ py -2 SendSounds_App.py
 > for example. I this guide we'll keep posting the commands line by like to prevent any confusion. It's also possible to press the `Tab` key on your keyboard to have access to the auto-completion for folder names / files on in some terminals, making it easy to not misstype any folders names / file locations.
 
 > [!important]
+>
 > Always execute the commands listed here as an adminitrator. This means that when opening your terminal, remember to ensure that this is opened as admin of your computer
 
 </details>
@@ -70,6 +73,7 @@ This tab is used to control general aspects of the script.
 1. **Sounds/Commands custom trigger**
    - Use this to define which trigger viewers will use to play any sound effect. Anything typed inside this box will be used.
   > [!tip]
+  >
   > Avoid using the default command triggers (usually `!` - for the bot - or `/` - for Twitch) in this field, to prevent the script from being overloaded by commands possible triggers what would conflict with the sounds
 1. **Sounds folder**
    - Use this to enter the folder path where your sounds are stored. The folder can also be selected by clickin on the button `Select a folder...`
@@ -132,6 +136,7 @@ This tab is used to control general aspects of the script.
 1. **Delete disabled sounds triggers**
    - Use this option to delete database entries where their trigerring were disabled. This action is irreversible!
   > [!note]
+  >
   > The database manager should be used with extreme care. Changes made in this section are non-reversible!
 
 #### Logs Controller
@@ -149,6 +154,7 @@ This tab is used to control general aspects of the script.
 1. **Delete All log files**
    - Use this button to delete all logs created by the both dashboard and script execution
   > [!note]
+  >
   > Remember that logs are important for the developer to track down any issues in case you need support. Deleting them may optmise disk space, but also make issues thracking hard.
 
 ### About
