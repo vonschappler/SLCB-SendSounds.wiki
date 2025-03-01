@@ -1,8 +1,26 @@
 # Table of contents:
 
-1. [Introduction](./Introduction)
-   1. [Motivation](./Introduction/#Motivation)
-   1. [Features](./Introduction/#Features)
+<details open>
+
+<summary>
+  <a href='./Introduction'>Introduction</a>
+</summary>
+
+1. [Motivation](./Introduction/#Motivation)
+1. [Features](./Introduction/#Features)
+</details>
+
+<details open>
+
+<summary>
+  <a href='./Introduction'>Introduction</a>
+</summary>
+
+1. [Motivation](./Introduction/#Motivation)
+1. [Features](./Introduction/#Features)
+</details>
+
+
 1. [About the Script Commands](./User-Guide/#about-the-script-commands)
    1. [Importing the Commands](./User-Guide/#importing-commands)
    1. [Commands details](./User-Guide/#command-details)
