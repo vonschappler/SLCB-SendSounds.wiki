@@ -64,7 +64,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary>
   <a href='./Using-the-Script'>Using the script</a>
 </summary>
