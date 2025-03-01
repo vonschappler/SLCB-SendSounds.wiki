@@ -18,6 +18,8 @@ With this in mind, this script was created per request for the streamer [Gwennsd
 
 - Prevent the overlapping audio mentioned
 
+---
+
 ## Features:
 
 - Bot commands to manage script and database of audio files

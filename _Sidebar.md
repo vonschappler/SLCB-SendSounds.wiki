@@ -1,7 +1,6 @@
 # Table of contents:
 
 <details open>
-
 <summary>
   <a href='./Introduction'>Introduction</a>
 </summary>
@@ -11,19 +10,42 @@
 </details>
 
 <details open>
-
 <summary>
-  <a href='./Introduction'>Introduction</a>
+  <a href='./Setup'>Setting up the script</a>
 </summary>
 
-1. [Motivation](./Introduction/#Motivation)
-1. [Features](./Introduction/#Features)
+1. [Checking Python instalation](./Setup/#Checking-Python-installation)
+1. [Download Script Dependencies](./Setup/#Download-Script-Dependencies)
+1. [Install Script Dependencies](./Setup/#Installing-pygame)
+1. [Final Checkup](./Setup/#Checking-pygame-installation)
 </details>
 
+<details open>
+<summary>
+  <a href='./SLCB-Interface'>About Streamlabs Chatbot Script Interface</a>
+</summary>
 
-1. [About the Script Commands](./User-Guide/#about-the-script-commands)
-   1. [Importing the Commands](./User-Guide/#importing-commands)
-   1. [Commands details](./User-Guide/#command-details)
+1. [Interface Details](./SLCB-Interacace/#Buttons-in-details)
+</details>
+
+<details open>
+<summary>
+  <a href='./Commands'>About the commands from the script</a>
+</summary>
+
+1. [Importing the Commands](./Commands/#Importing-commands)
+1. [Commands details](./Commands/#Commands-details)
+</details>
+
+<details open>
+<summary>
+  <a href='./Dashboard'>About the script Dashboard</a>
+</summary>
+
+1. [Importing the Commands](./Commands/#Importing-commands)
+1. [Commands details](./Commands/#Commands-details)
+</details>
+
 1. [About the Dashboard](./User-Guide/#about-the-dashboard)
    1. [Opening the Dashboard](./User-Guide/#opening-the-dashboard)
    1. [Installing pygame 2.0.3](./User-Guide/#installing-pygame-203)
