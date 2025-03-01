@@ -162,3 +162,4 @@ This tab is used to display some basic and aditional information about the scrip
 ###### <a name='fn_01'>1</a>: Keep in mind that the script loading is still affected by how many sounds are stored in the sounds folder
 
 ###### <a name='fn_02'>2</a>: Note that it's also possible to add any chat message using custom commands. To learn more, please refer the section [Creating Custom Commands](./Creating-custom-commands).
+

@@ -45,14 +45,21 @@
 1. [Opening the Dashboard](./Dashboard/#opening-the-dashboard)
 1. [Dashboard details](./Dashboard/#dashboard-details)
    1. [Script Settings](./Dashboard/#script-settings)
-   1. [Sound Adjustment](./Dashboard/#individual-sounds-adjustments)
+   1. [Individual Sound Adjustment](./Dashboard/#individual-sounds-adjustments)
    1. [Database Manager](./Dashboard/#database-manager)
    1. [Logs Controller](./Dashboard/#logs-controller)
 
 </details>
 
-1.  [OBS Settings](./User-Guide/#obs-settings)
-    1. [Adding the Overlay](./User-Guide/#adding-the-overlay)
+<details open>
+
+<summary><a href='./OBS-Settings'>OBS settings</a></summary>
+
+1. [Adding the Overlay](./OBS-Settings/#adding-the-overlay)
+
+</details>
+
+
 1.  [Using the script](./User-Guide/#using-the-script)
 1.  [Creating custom commands](./User-Guide/#creating-commands)
 1.  [Troubleshoot](./User-Guide/#troubleshoot)
