@@ -25,7 +25,7 @@
   <a href='./SLCB-Interface'>About Streamlabs Chatbot Script Interface</a>
 </summary>
 
-1. [Interface Details](./SLCB-Interacace/#Buttons-in-details)
+1. [Interface Details](./SLCB-Interface/#buttons-in-details)
 </details>
 
 <details open>
@@ -58,7 +58,6 @@
 1. [Adding the Overlay](./OBS-Settings/#adding-the-overlay)
 
 </details>
-
 
 1.  [Using the script](./User-Guide/#using-the-script)
 1.  [Creating custom commands](./User-Guide/#creating-commands)
