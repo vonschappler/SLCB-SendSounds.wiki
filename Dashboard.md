@@ -4,8 +4,7 @@ This dashboard was created to make the script management easier for the user, in
 
 The dashboard can be opened in two different ways:
 
-<details>
-<summary>Using command lines</summary>
+### Using command lines
 
 > [!note]
 >
@@ -26,7 +25,7 @@ $ py -2 SendSounds_App.py
 
 > [!tip]
 >
-> If you are using Powershell as the terminal, both commands can be entered in a single line, just like the example below, for example. I this guide we'll keep posting the commands line by like to prevent any confusion. It's also possible to press the `Tab` key on your keyboard to have access to the auto-completion for folder names / files on in some terminals, making it easy to not misstype any folders names / file locations.
+> If you are using Powershell as the terminal, both commands can be entered in a single line, just like the example below, for example. I this guide we'll keep posting the commands line by like to prevent any confusion. It's also possible to press the `Tab` key on your keyboard to have access to the auto-completion for folder names / files on in some terminals, making it easy to not mistype any folders names / file locations.
 
 ```powershell
   $ cd C:\SLCB\Services\Scripts\SLCB_SendSounds\SendSounds-GUI; python SendSounds_App.py
@@ -36,10 +35,7 @@ $ py -2 SendSounds_App.py
 >
 > Always execute the commands listed here as an adminitrator. This means that when opening your terminal, remember to ensure that this is opened as admin of your computer
 
-</details>
-
-<details>
-<summary>Using Streamlabs Chatbot:</summary>
+### Using Streamlabs Chatbot
 
 Opening the dashboard using Streamlabs Chatbot is a lot eaiser than using the command lines. But there is a catch to it, this will "lock" the bot execution for as long as the dashboard is opened.
 
@@ -47,8 +43,6 @@ To open the dashboard using Streamlabs Chatbot, you can either:
 
 1. **Click on the button `Open Dashboard` in the Script GUI inside the `Scripts` tab of the chatbot**; or
 2. **IF you have already [imported](./Commands/#importing-commands) and enabled the commands provided with the script to your `Commands` tab, just type the command `!soundsdb` on the bot's console tab**.
-
-</details>
 
 ---
 
