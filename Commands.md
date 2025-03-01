@@ -1,6 +1,6 @@
 This script was written with a set of commands that allow easy control of some features of it. The commands are inside the script folder in the file `[SLCB] SendSounds_commands.abcomg`, which is the file that needs to be imported to the **Commands** tab inside **Streamlabs Chabot**.
 
-### Importing Commands:
+## Importing commands:
 
 The commands can be easily imported using the import function in the tabs command. You can either follow the **Streamlabs Chabot** documentation to learn how to import commands or you can following the steps below.
 
@@ -22,7 +22,9 @@ The commands can be easily imported using the import function in the tabs comman
 
 5. Test the commands and script by typing `!soundsdb` on the bot console. IF everything is working as intended, the script dashboard will open.
 
-### Commands details:
+---
+
+## Commands details:
 
 The commands are listed in alphabetic order:
 
@@ -43,7 +45,7 @@ The commands are listed in alphabetic order:
 1.  **!soundslist**
     <details>
       
-      **Syntax:** !soundslist
+    **Syntax:** !soundslist
 
     **Function:** Lists the last saved sounds from inside the sound database
 
@@ -57,7 +59,7 @@ The commands are listed in alphabetic order:
 1.  **!soundsrld**
     <details>
       
-      **Syntax:** !soundsrld
+    **Syntax:** !soundsrld
 
     **Function:** Reloads the script and refresh the database with the last saved information provaded in the dashboard for both base script settings and sounds settings
 

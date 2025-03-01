@@ -1,4 +1,4 @@
-The main script interface (accesssible by clicking on the **Scripts** tab of **Streamlabs Chatobt**) is formed only by buttons, each one with a specific function:
+The main script interface (accesssible by clicking on the **Scripts** tab of **Streamlabs Chatbot**) is formed only by buttons, each one with a specific function:
 
 ![Script interface](./images/script-interface.png)
 
