@@ -45,7 +45,7 @@ Opening the dashboard using Streamlabs Chatbot is a lot eaiser than using the co
 To open the dashboard using Streamlabs Chatbot, you can either:
 
 1. **Click on the button `Open Dashboard` in the Script GUI inside the `Scripts` tab of the chatbot**; or
-2. **IF you have already [imported](./Commands#importing-commands) and enabled the commands provided with the script to your `Commands` tab, just type the command `!soundsdb` on the bot's console tab**.
+2. **IF you have already [imported](./Commands/#importing-commands) and enabled the commands provided with the script to your `Commands` tab, just type the command `!soundsdb` on the bot's console tab**.
 
 </details>
 
