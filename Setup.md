@@ -47,7 +47,7 @@ As pointed before, this script depends on a external package called **pygame**. 
 Also, **pygame** depends on **Visual Studio C++** libraries for **Python**, so it's necessary to:
 
 1. Download and install the **Visual Studio C++ for Python** clicking [here](https://web.archive.org/web/20190720195601/http://www.microsoft.com/en-us/download/confirmation.aspx?id=44266)
-1. Download **pygame version 2.0.3** from [pygame official repository](https://github.com/pygame/pygame/releases/download/2.0.3/pygame-2.0.3.tar.gz) or from [this script repository](https://github.com/vonschappler/SLCB-SendSounds/releases/download/v-1.0.0/pygame-2.0.3.tar.gz).
+1. Download **pygame version 2.0.3** from [pygame official repository](https://github.com/pygame/pygame/releases/download/2.0.3/pygame-2.0.3.tar.gz) or from [this script repository](https://github.com/vonschappler/SLCB-SendSounds/releases/download/v-1.0.1/pygame-2.0.3.tar.gz).
 
 > [!note]
 > For simplification purposes, from this point we'll assume that **pygame** was downloaded inside the the folder **C:\Downloads**. If you have a different default downloads folder or saved the files in a different folder, replace `C:\Downloads` by the folder containing the downloaded files.

@@ -79,5 +79,6 @@
 </summary>
 
 1. [Dashboard does not open](./Troubleshoot/#dashboard-does-not-open)
+1. [No sound is played on OBS](./Troubleshoot/#the-overlay-does-not-play-any-sound)
 
 </details>
